@@ -1,0 +1,854 @@
+[
+  {
+    "chunk_id": 0,
+    "word_count": 215,
+    "char_count": 1389,
+    "sentence_count": 1,
+    "page_number": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 1,
+    "word_count": 212,
+    "char_count": 1480,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 2,
+    "word_count": 203,
+    "char_count": 1361,
+    "sentence_count": 1,
+    "page_number": 2,
+    "category": "general"
+  },
+  {
+    "chunk_id": 3,
+    "word_count": 229,
+    "char_count": 1453,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 4,
+    "word_count": 217,
+    "char_count": 1417,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 5,
+    "word_count": 205,
+    "char_count": 1287,
+    "sentence_count": 1,
+    "page_number": 3,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 6,
+    "word_count": 212,
+    "char_count": 1293,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 7,
+    "word_count": 212,
+    "char_count": 1358,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 8,
+    "word_count": 241,
+    "char_count": 1509,
+    "sentence_count": 1,
+    "page_number": 4,
+    "category": "general"
+  },
+  {
+    "chunk_id": 9,
+    "word_count": 253,
+    "char_count": 1684,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 10,
+    "word_count": 226,
+    "char_count": 1450,
+    "sentence_count": 1,
+    "page_number": 5,
+    "category": "exclusions"
+  },
+  {
+    "chunk_id": 11,
+    "word_count": 215,
+    "char_count": 1317,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 12,
+    "word_count": 226,
+    "char_count": 1570,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 13,
+    "word_count": 204,
+    "char_count": 1328,
+    "sentence_count": 1,
+    "page_number": 6,
+    "category": "exclusions"
+  },
+  {
+    "chunk_id": 14,
+    "word_count": 270,
+    "char_count": 1564,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 15,
+    "word_count": 203,
+    "char_count": 1381,
+    "sentence_count": 1,
+    "page_number": 7,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 16,
+    "word_count": 247,
+    "char_count": 1636,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 17,
+    "word_count": 207,
+    "char_count": 1321,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 18,
+    "word_count": 209,
+    "char_count": 1226,
+    "sentence_count": 1,
+    "page_number": 8,
+    "category": "general"
+  },
+  {
+    "chunk_id": 19,
+    "word_count": 213,
+    "char_count": 1305,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 20,
+    "word_count": 252,
+    "char_count": 1554,
+    "sentence_count": 1,
+    "page_number": 9,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 21,
+    "word_count": 211,
+    "char_count": 1458,
+    "sentence_count": 1,
+    "category": "limits"
+  },
+  {
+    "chunk_id": 22,
+    "word_count": 207,
+    "char_count": 1438,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 23,
+    "word_count": 211,
+    "char_count": 1382,
+    "sentence_count": 1,
+    "page_number": 10,
+    "category": "general"
+  },
+  {
+    "chunk_id": 24,
+    "word_count": 205,
+    "char_count": 1365,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 25,
+    "word_count": 214,
+    "char_count": 1381,
+    "sentence_count": 1,
+    "page_number": 11,
+    "category": "exclusions"
+  },
+  {
+    "chunk_id": 26,
+    "word_count": 213,
+    "char_count": 1374,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 27,
+    "word_count": 229,
+    "char_count": 1515,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 28,
+    "word_count": 204,
+    "char_count": 1256,
+    "sentence_count": 1,
+    "page_number": 12,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 29,
+    "word_count": 240,
+    "char_count": 1486,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 30,
+    "word_count": 201,
+    "char_count": 1237,
+    "sentence_count": 1,
+    "page_number": 13,
+    "category": "exclusions"
+  },
+  {
+    "chunk_id": 31,
+    "word_count": 223,
+    "char_count": 1493,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 32,
+    "word_count": 202,
+    "char_count": 1324,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 33,
+    "word_count": 204,
+    "char_count": 1345,
+    "sentence_count": 1,
+    "page_number": 14,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 34,
+    "word_count": 234,
+    "char_count": 1445,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 35,
+    "word_count": 209,
+    "char_count": 1379,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 36,
+    "word_count": 207,
+    "char_count": 1286,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 37,
+    "word_count": 238,
+    "char_count": 1562,
+    "sentence_count": 1,
+    "page_number": 15,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 38,
+    "word_count": 237,
+    "char_count": 1527,
+    "sentence_count": 1,
+    "category": "exclusions"
+  },
+  {
+    "chunk_id": 39,
+    "word_count": 225,
+    "char_count": 1389,
+    "sentence_count": 1,
+    "page_number": 16,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 40,
+    "word_count": 224,
+    "char_count": 1382,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 41,
+    "word_count": 208,
+    "char_count": 1334,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 42,
+    "word_count": 214,
+    "char_count": 1311,
+    "sentence_count": 1,
+    "page_number": 17,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 43,
+    "word_count": 274,
+    "char_count": 1556,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 44,
+    "word_count": 231,
+    "char_count": 1369,
+    "sentence_count": 1,
+    "page_number": 18,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 45,
+    "word_count": 223,
+    "char_count": 1437,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 46,
+    "word_count": 201,
+    "char_count": 1122,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 47,
+    "word_count": 207,
+    "char_count": 1274,
+    "sentence_count": 1,
+    "page_number": 19,
+    "category": "limits"
+  },
+  {
+    "chunk_id": 48,
+    "word_count": 229,
+    "char_count": 1485,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 49,
+    "word_count": 211,
+    "char_count": 1344,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 50,
+    "word_count": 220,
+    "char_count": 1331,
+    "sentence_count": 1,
+    "page_number": 20,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 51,
+    "word_count": 205,
+    "char_count": 1331,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 52,
+    "word_count": 215,
+    "char_count": 1351,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 53,
+    "word_count": 201,
+    "char_count": 1215,
+    "sentence_count": 1,
+    "page_number": 21,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 54,
+    "word_count": 203,
+    "char_count": 1241,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 55,
+    "word_count": 213,
+    "char_count": 1431,
+    "sentence_count": 1,
+    "category": "limits"
+  },
+  {
+    "chunk_id": 56,
+    "word_count": 210,
+    "char_count": 1352,
+    "sentence_count": 1,
+    "page_number": 22,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 57,
+    "word_count": 229,
+    "char_count": 1660,
+    "sentence_count": 1,
+    "category": "exclusions"
+  },
+  {
+    "chunk_id": 58,
+    "word_count": 209,
+    "char_count": 1343,
+    "sentence_count": 1,
+    "page_number": 23,
+    "category": "limits"
+  },
+  {
+    "chunk_id": 59,
+    "word_count": 204,
+    "char_count": 1363,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 60,
+    "word_count": 219,
+    "char_count": 1351,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 61,
+    "word_count": 208,
+    "char_count": 1317,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 62,
+    "word_count": 251,
+    "char_count": 1516,
+    "sentence_count": 1,
+    "page_number": 24,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 63,
+    "word_count": 202,
+    "char_count": 1220,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 64,
+    "word_count": 221,
+    "char_count": 1417,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 65,
+    "word_count": 215,
+    "char_count": 1236,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 66,
+    "word_count": 220,
+    "char_count": 1292,
+    "sentence_count": 1,
+    "page_number": 25,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 67,
+    "word_count": 207,
+    "char_count": 1157,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 68,
+    "word_count": 217,
+    "char_count": 1254,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 69,
+    "word_count": 230,
+    "char_count": 1356,
+    "sentence_count": 1,
+    "page_number": 26,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 70,
+    "word_count": 205,
+    "char_count": 1243,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 71,
+    "word_count": 204,
+    "char_count": 1264,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 72,
+    "word_count": 215,
+    "char_count": 1330,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 73,
+    "word_count": 257,
+    "char_count": 1457,
+    "sentence_count": 1,
+    "page_number": 27,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 74,
+    "word_count": 216,
+    "char_count": 1395,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 75,
+    "word_count": 234,
+    "char_count": 1382,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 76,
+    "word_count": 211,
+    "char_count": 1237,
+    "sentence_count": 1,
+    "page_number": 28,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 77,
+    "word_count": 202,
+    "char_count": 1262,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 78,
+    "word_count": 215,
+    "char_count": 1340,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 79,
+    "word_count": 216,
+    "char_count": 1312,
+    "sentence_count": 1,
+    "page_number": 29,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 80,
+    "word_count": 205,
+    "char_count": 1266,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 81,
+    "word_count": 207,
+    "char_count": 1122,
+    "sentence_count": 1,
+    "page_number": 30,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 82,
+    "word_count": 210,
+    "char_count": 1150,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 83,
+    "word_count": 234,
+    "char_count": 1345,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 84,
+    "word_count": 218,
+    "char_count": 1337,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 85,
+    "word_count": 202,
+    "char_count": 1298,
+    "sentence_count": 1,
+    "page_number": 31,
+    "category": "general"
+  },
+  {
+    "chunk_id": 86,
+    "word_count": 215,
+    "char_count": 1307,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 87,
+    "word_count": 228,
+    "char_count": 1283,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 88,
+    "word_count": 202,
+    "char_count": 1356,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 89,
+    "word_count": 227,
+    "char_count": 1438,
+    "sentence_count": 1,
+    "page_number": 32,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 90,
+    "word_count": 208,
+    "char_count": 1299,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 91,
+    "word_count": 216,
+    "char_count": 1304,
+    "sentence_count": 1,
+    "page_number": 33,
+    "category": "general"
+  },
+  {
+    "chunk_id": 92,
+    "word_count": 228,
+    "char_count": 1345,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 93,
+    "word_count": 278,
+    "char_count": 1639,
+    "sentence_count": 1,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 94,
+    "word_count": 241,
+    "char_count": 1424,
+    "sentence_count": 1,
+    "page_number": 34,
+    "category": "claims"
+  },
+  {
+    "chunk_id": 95,
+    "word_count": 208,
+    "char_count": 1205,
+    "sentence_count": 1,
+    "category": "coverage"
+  },
+  {
+    "chunk_id": 96,
+    "word_count": 204,
+    "char_count": 1150,
+    "sentence_count": 1,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 97,
+    "word_count": 208,
+    "char_count": 1319,
+    "sentence_count": 1,
+    "page_number": 35,
+    "category": "exclusions"
+  },
+  {
+    "chunk_id": 98,
+    "word_count": 295,
+    "char_count": 2056,
+    "sentence_count": 1,
+    "page_number": 36,
+    "category": "general"
+  },
+  {
+    "chunk_id": 99,
+    "word_count": 226,
+    "char_count": 1411,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 100,
+    "word_count": 257,
+    "char_count": 1765,
+    "sentence_count": 1,
+    "page_number": 37,
+    "category": "general"
+  },
+  {
+    "chunk_id": 101,
+    "word_count": 456,
+    "char_count": 3067,
+    "sentence_count": 1,
+    "page_number": 38,
+    "category": "general"
+  },
+  {
+    "chunk_id": 102,
+    "word_count": 329,
+    "char_count": 2208,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 103,
+    "word_count": 479,
+    "char_count": 3312,
+    "sentence_count": 1,
+    "page_number": 39,
+    "category": "general"
+  },
+  {
+    "chunk_id": 104,
+    "word_count": 282,
+    "char_count": 1730,
+    "sentence_count": 1,
+    "page_number": 40,
+    "category": "exclusions"
+  },
+  {
+    "chunk_id": 105,
+    "word_count": 209,
+    "char_count": 1234,
+    "sentence_count": 1,
+    "page_number": 41,
+    "category": "general"
+  },
+  {
+    "chunk_id": 106,
+    "word_count": 330,
+    "char_count": 2157,
+    "sentence_count": 1,
+    "page_number": 42,
+    "category": "general"
+  },
+  {
+    "chunk_id": 107,
+    "word_count": 201,
+    "char_count": 1177,
+    "sentence_count": 1,
+    "page_number": 44,
+    "category": "general"
+  },
+  {
+    "chunk_id": 108,
+    "word_count": 203,
+    "char_count": 1265,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 109,
+    "word_count": 205,
+    "char_count": 1275,
+    "sentence_count": 1,
+    "page_number": 45,
+    "category": "general"
+  },
+  {
+    "chunk_id": 110,
+    "word_count": 210,
+    "char_count": 1322,
+    "sentence_count": 1,
+    "page_number": 46,
+    "category": "general"
+  },
+  {
+    "chunk_id": 111,
+    "word_count": 201,
+    "char_count": 1388,
+    "sentence_count": 1,
+    "category": "general"
+  },
+  {
+    "chunk_id": 112,
+    "word_count": 203,
+    "char_count": 1349,
+    "sentence_count": 1,
+    "page_number": 47,
+    "category": "general"
+  },
+  {
+    "chunk_id": 113,
+    "word_count": 434,
+    "char_count": 2364,
+    "sentence_count": 1,
+    "page_number": 48,
+    "category": "premium"
+  },
+  {
+    "chunk_id": 114,
+    "word_count": 285,
+    "char_count": 1564,
+    "sentence_count": 1,
+    "category": "premium"
+  }
+]
